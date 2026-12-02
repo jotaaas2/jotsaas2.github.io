@@ -1,5 +1,6 @@
 const toggleBtn = document.getElementById('theme-toggle');
 
+// Проверяем сохраненную тему при загрузке страницы
 if (localStorage.getItem('theme') === 'dark') {
     document.body.classList.add('dark');
 }
